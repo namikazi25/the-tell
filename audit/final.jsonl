@@ -1,0 +1,400 @@
+{"seed":8500000,"opponent":"bayesian","seat":0,"hand":[1,2,2,2,3],"history":["BID 1 6","BID 2 3","BID 3 2","BID 3 3"],"actions":["BID 4 3","BID 4 3","BID 3 4","BID 4 2","BID 3 4","CALL","BID 4 2","BID 4 3"]}
+{"seed":8500001,"opponent":"honest","seat":0,"hand":[2,4,4,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 4","BID 2 1","BID 3 6","BID 2 2","BID 2 4","BID 2 2","BID 3 4"]}
+{"seed":8500002,"opponent":"bayesian","seat":1,"hand":[2,3,5,5,6],"history":["BID 1 6"],"actions":["BID 2 5","BID 2 1","BID 2 5","BID 2 5","BID 2 6","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500003,"opponent":"probability","seat":0,"hand":[2,2,3,4,4],"history":["BID 1 6","BID 2 1","BID 2 4","BID 2 6"],"actions":["CALL","CALL","BID 4 2","CALL","BID 3 1","BID 3 4","BID 3 4","BID 3 1"]}
+{"seed":8500004,"opponent":"bold","seat":0,"hand":[1,1,3,3,4],"history":["BID 1 6","BID 2 4","BID 3 4","BID 4 4"],"actions":["BID 5 4","CALL","CALL","BID 5 4","BID 4 5","CALL","CALL","BID 5 4"]}
+{"seed":8500005,"opponent":"bayesian","seat":0,"hand":[1,1,2,4,6],"history":["BID 1 5","BID 2 3"],"actions":["BID 2 5","BID 3 1","BID 2 4","BID 2 4","BID 2 6","BID 2 4","BID 2 6","BID 2 4"]}
+{"seed":8500006,"opponent":"honest","seat":1,"hand":[1,4,4,4,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 1 6","BID 1 6","BID 1 6","BID 1 6","BID 1 6","BID 1 6","BID 1 6"]}
+{"seed":8500007,"opponent":"bayesian","seat":1,"hand":[1,2,3,4,5],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 5","BID 3 5"],"actions":["BID 4 3","BID 3 6","CALL","CALL","BID 4 5","INVALID","BID 3 6","BID 4 5"]}
+{"seed":8500008,"opponent":"bold","seat":1,"hand":[1,1,1,4,6],"history":["BID 4 4"],"actions":["BID 5 4","BID 5 4","CALL","BID 5 4","BID 5 4","CALL","CALL","CALL"]}
+{"seed":8500009,"opponent":"honest","seat":0,"hand":[2,3,3,5,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 2 6","BID 3 5","BID 3 1","BID 2 6","BID 3 3","BID 2 6"]}
+{"seed":8500010,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,5],"history":["BID 1 6","BID 2 2","BID 2 4","BID 3 2"],"actions":["BID 4 2","BID 3 6","BID 4 6","BID 4 2","CALL","BID 6 2","BID 4 4","BID 4 2"]}
+{"seed":8500011,"opponent":"probability","seat":1,"hand":[3,4,4,5,6],"history":["BID 3 3"],"actions":["BID 3 4","BID 4 3","BID 4 3","BID 3 4","BID 3 4","BID 3 4","BID 3 4","CALL"]}
+{"seed":8500012,"opponent":"bayesian","seat":1,"hand":[1,3,4,5,6],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 4 5","BID 3 5","BID 3 5"]}
+{"seed":8500013,"opponent":"honest","seat":1,"hand":[1,1,2,3,4],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500014,"opponent":"pressure","seat":0,"hand":[1,2,2,4,4],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 3 5","BID 2 2","BID 2 1","BID 3 2","BID 2 2","BID 2 4","BID 2 4"]}
+{"seed":8500015,"opponent":"bayesian","seat":0,"hand":[2,4,4,4,5],"history":["BID 1 6","BID 2 6","BID 3 4","BID 3 6"],"actions":["CALL","BID 4 4","BID 4 4","CALL","CALL","CALL","BID 4 4","BID 4 4"]}
+{"seed":8500016,"opponent":"bold","seat":0,"hand":[1,5,6,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 5","BID 2 5","BID 3 6","BID 3 6","BID 2 6","BID 3 6","INVALID"]}
+{"seed":8500017,"opponent":"honest","seat":0,"hand":[1,1,2,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 3 1","BID 2 1","INVALID","BID 3 1","BID 2 1","BID 2 1","BID 2 5"]}
+{"seed":8500018,"opponent":"probability","seat":0,"hand":[2,2,2,5,6],"history":["BID 1 6","BID 2 1"],"actions":["CALL","BID 3 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 3"]}
+{"seed":8500019,"opponent":"bayesian","seat":1,"hand":[2,3,4,5,5],"history":["BID 3 2","BID 3 5","BID 4 2"],"actions":["CALL","BID 5 5","CALL","CALL","BID 4 3","BID 4 5","CALL","CALL"]}
+{"seed":8500020,"opponent":"bayesian","seat":0,"hand":[1,1,4,4,5],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 5","BID 4 4","BID 2 6","BID 2 6","BID 2 6","BID 3 5","BID 2 6","BID 3 5"]}
+{"seed":8500021,"opponent":"honest","seat":1,"hand":[2,2,3,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 5","BID 1 6","BID 2 1","BID 2 4","BID 2 5","BID 2 6"],"actions":["CALL","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 4","BID 5 2"]}
+{"seed":8500022,"opponent":"bayesian","seat":1,"hand":[1,2,3,5,6],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 4 5","BID 3 5","BID 3 5"]}
+{"seed":8500023,"opponent":"probability","seat":1,"hand":[2,2,3,5,6],"history":["BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 3 1","INVALID","BID 2 2","BID 2 2"]}
+{"seed":8500024,"opponent":"bold","seat":1,"hand":[1,3,5,6,6],"history":["BID 3 2"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500025,"opponent":"bayesian","seat":0,"hand":[1,2,4,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 4","BID 2 4","BID 2 4","BID 3 1","BID 2 4","BID 3 1","BID 2 4","BID 2 4"]}
+{"seed":8500026,"opponent":"honest","seat":0,"hand":[1,3,4,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 4","BID 3 1","BID 2 4","BID 2 4","BID 2 2","BID 2 4","BID 2 4","BID 2 4"]}
+{"seed":8500027,"opponent":"bayesian","seat":1,"hand":[1,3,4,4,5],"history":["BID 2 5"],"actions":["BID 3 5","INVALID","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500028,"opponent":"bold","seat":0,"hand":[1,5,6,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 5","BID 2 6","BID 2 1","INVALID","BID 2 6","BID 3 6","BID 3 6"]}
+{"seed":8500029,"opponent":"honest","seat":1,"hand":[1,2,4,4,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 2 4","BID 2 5"],"actions":["BID 2 6","BID 3 4","BID 3 4","BID 4 4","BID 3 4","BID 3 4","BID 3 5","BID 3 5"]}
+{"seed":8500030,"opponent":"bayesian","seat":0,"hand":[2,2,2,3,5],"history":["BID 1 6","BID 2 5","BID 3 5","BID 4 5"],"actions":["CALL","CALL","BID 5 5","BID 5 5","CALL","BID 5 2","BID 5 2","CALL"]}
+{"seed":8500031,"opponent":"probability","seat":0,"hand":[2,2,2,3,6],"history":["BID 1 5","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 3 1","BID 3 2","BID 2 2","BID 2 2"]}
+{"seed":8500032,"opponent":"bayesian","seat":1,"hand":[1,1,3,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 3 4","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500033,"opponent":"honest","seat":0,"hand":[2,4,5,5,5],"history":["BID 1 6","BID 2 1","BID 2 5","BID 3 4","BID 3 5","BID 4 4"],"actions":["BID 5 5","BID 4 5","CALL","BID 5 5","CALL","BID 5 5","BID 6 4","CALL"]}
+{"seed":8500034,"opponent":"pressure","seat":1,"hand":[1,4,5,6,6],"history":["BID 3 2"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500035,"opponent":"bayesian","seat":0,"hand":[1,1,2,2,3],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 4","BID 2 1","BID 2 2","BID 2 1"]}
+{"seed":8500036,"opponent":"bold","seat":1,"hand":[1,1,2,3,3],"history":["BID 3 4"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500037,"opponent":"honest","seat":1,"hand":[2,2,3,3,6],"history":["BID 1 1"],"actions":["BID 1 4","BID 1 2","CALL","BID 1 4","BID 1 2","BID 1 3","BID 1 2","BID 1 2"]}
+{"seed":8500038,"opponent":"probability","seat":1,"hand":[1,1,3,5,6],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 2 6","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 4 5"]}
+{"seed":8500039,"opponent":"bayesian","seat":1,"hand":[2,2,2,6,6],"history":["BID 1 6"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 2 6"]}
+{"seed":8500040,"opponent":"bayesian","seat":0,"hand":[2,2,4,5,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 5","BID 2 6","BID 3 6"],"actions":["BID 4 6","BID 4 6","INVALID","CALL","BID 4 2","CALL","BID 5 6","BID 4 2"]}
+{"seed":8500041,"opponent":"honest","seat":0,"hand":[1,3,4,4,4],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 4","BID 2 4","BID 2 4","BID 2 3","BID 2 2","BID 3 4","BID 2 4","BID 3 4"]}
+{"seed":8500042,"opponent":"bayesian","seat":1,"hand":[1,3,3,3,4],"history":["BID 1 6"],"actions":["BID 3 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 3 3"]}
+{"seed":8500043,"opponent":"probability","seat":0,"hand":[2,3,3,3,4],"history":["BID 1 6","BID 2 2"],"actions":["BID 3 2","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 3 3","BID 2 5","BID 2 3"]}
+{"seed":8500044,"opponent":"bold","seat":0,"hand":[2,3,3,5,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 5","BID 2 6","BID 2 5","BID 2 2","BID 3 5","BID 2 5","BID 2 2","BID 2 3"]}
+{"seed":8500045,"opponent":"bayesian","seat":0,"hand":[1,1,1,5,5],"history":["BID 1 6","BID 2 3","BID 2 5","BID 3 5"],"actions":["BID 4 5","BID 4 5","BID 4 5","BID 4 1","BID 4 5","BID 4 5","BID 5 5","CALL"]}
+{"seed":8500046,"opponent":"honest","seat":1,"hand":[1,4,4,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 2 4","BID 2 5","BID 2 6","BID 3 3"],"actions":["BID 3 4","BID 3 4","CALL","CALL","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500047,"opponent":"bayesian","seat":1,"hand":[1,1,1,1,3],"history":["BID 1 6"],"actions":["BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 3 1","BID 2 3","BID 2 1","BID 3 1"]}
+{"seed":8500048,"opponent":"bold","seat":1,"hand":[3,4,4,4,5],"history":["BID 4 1"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500049,"opponent":"honest","seat":0,"hand":[1,2,2,6,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 3","BID 2 6","BID 3 3"],"actions":["BID 3 6","BID 3 6","CALL","CALL","BID 4 6","CALL","CALL","CALL"]}
+{"seed":8500050,"opponent":"bayesian","seat":0,"hand":[2,2,3,5,5],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 4"],"actions":["BID 3 2","BID 2 5","CALL","CALL","BID 2 5","BID 2 5","BID 2 5","BID 2 6"]}
+{"seed":8500051,"opponent":"probability","seat":1,"hand":[2,2,3,5,5],"history":["BID 2 6"],"actions":["BID 3 2","BID 3 5","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500052,"opponent":"bayesian","seat":1,"hand":[1,2,3,5,6],"history":["BID 2 2","BID 3 2","BID 4 2"],"actions":["BID 5 2","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500053,"opponent":"honest","seat":1,"hand":[1,3,4,5,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 5","BID 1 4"]}
+{"seed":8500054,"opponent":"pressure","seat":0,"hand":[1,4,5,6,6],"history":["BID 1 5","BID 1 6","BID 2 6","BID 3 3"],"actions":["CALL","BID 3 6","CALL","CALL","CALL","BID 3 6","CALL","BID 3 6"]}
+{"seed":8500055,"opponent":"bayesian","seat":0,"hand":[2,3,4,4,5],"history":["BID 1 6","BID 2 1","BID 2 4","BID 2 5"],"actions":["CALL","CALL","BID 3 4","BID 2 6","BID 2 6","BID 3 4","BID 3 4","BID 3 5"]}
+{"seed":8500056,"opponent":"bold","seat":0,"hand":[3,3,4,5,6],"history":["BID 1 5","BID 2 4","BID 2 5","BID 3 4"],"actions":["BID 4 3","BID 4 2","BID 3 5","CALL","BID 3 5","CALL","BID 4 4","BID 3 5"]}
+{"seed":8500057,"opponent":"honest","seat":0,"hand":[1,3,3,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 3","BID 2 3","BID 2 5","BID 2 3","BID 2 1","BID 2 3","BID 2 3","BID 2 3"]}
+{"seed":8500058,"opponent":"probability","seat":0,"hand":[1,2,3,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 2","BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 3 1"]}
+{"seed":8500059,"opponent":"bayesian","seat":1,"hand":[1,3,4,6,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 4 6","BID 3 6","BID 3 6","BID 3 5","BID 3 6","BID 4 6","BID 3 6"]}
+{"seed":8500060,"opponent":"bayesian","seat":0,"hand":[1,4,4,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 4","BID 2 1","BID 2 4","BID 3 6","BID 3 4","BID 2 4","BID 2 4"]}
+{"seed":8500061,"opponent":"honest","seat":1,"hand":[2,2,3,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 2 2","BID 1 6","BID 3 2","BID 2 2","BID 2 1","BID 1 6","BID 1 6","BID 1 6"]}
+{"seed":8500062,"opponent":"bayesian","seat":1,"hand":[1,1,2,5,6],"history":["BID 2 4","BID 3 4","BID 4 4"],"actions":["CALL","BID 4 6","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500063,"opponent":"probability","seat":1,"hand":[1,2,3,3,4],"history":["BID 2 2"],"actions":["BID 2 3","BID 3 2","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 3 2","BID 2 3"]}
+{"seed":8500064,"opponent":"bold","seat":1,"hand":[1,2,4,5,5],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500065,"opponent":"bayesian","seat":0,"hand":[1,3,4,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 4","BID 2 6","BID 2 1","BID 2 1","BID 3 4","BID 2 4","BID 2 6"]}
+{"seed":8500066,"opponent":"honest","seat":0,"hand":[1,2,5,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 5","BID 2 5","BID 2 2","BID 2 5","BID 2 5","BID 2 1","BID 2 5","BID 2 1"]}
+{"seed":8500067,"opponent":"bayesian","seat":1,"hand":[1,2,2,4,5],"history":["BID 2 4","BID 3 4","BID 4 4"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500068,"opponent":"bold","seat":0,"hand":[2,4,6,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 6","BID 2 1","BID 3 6","BID 2 5","BID 2 6","BID 3 6","BID 2 2","BID 2 4"]}
+{"seed":8500069,"opponent":"honest","seat":1,"hand":[2,2,3,5,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","TIMEOUT","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500070,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,5],"history":["BID 1 6","BID 2 2","BID 2 3","BID 2 6"],"actions":["BID 3 2","BID 3 5","BID 3 2","CALL","BID 3 2","CALL","BID 3 1","CALL"]}
+{"seed":8500071,"opponent":"probability","seat":0,"hand":[1,2,3,3,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 3","BID 2 3","BID 2 3","BID 2 1","BID 2 3","BID 3 3","BID 2 2","BID 2 2"]}
+{"seed":8500072,"opponent":"bayesian","seat":1,"hand":[1,2,2,4,5],"history":["BID 3 2"],"actions":["BID 4 2","BID 4 2","BID 5 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2"]}
+{"seed":8500073,"opponent":"honest","seat":0,"hand":[1,1,3,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 5","BID 2 1","BID 3 5","BID 2 2","BID 2 3","BID 2 1","BID 2 1"]}
+{"seed":8500074,"opponent":"pressure","seat":1,"hand":[1,2,2,2,3],"history":["BID 5 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500075,"opponent":"bayesian","seat":0,"hand":[1,1,3,3,5],"history":["BID 1 6","BID 2 1","BID 2 3","BID 2 6"],"actions":["BID 4 1","BID 3 1","BID 3 1","BID 3 1","BID 3 1","BID 3 5","CALL","BID 3 1"]}
+{"seed":8500076,"opponent":"bold","seat":1,"hand":[1,3,4,5,5],"history":["BID 3 4"],"actions":["BID 3 5","BID 4 4","BID 3 5","BID 3 5","BID 3 5","BID 4 4","CALL","BID 3 5"]}
+{"seed":8500077,"opponent":"honest","seat":1,"hand":[2,3,3,4,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 1 6","BID 2 3","BID 1 6","BID 2 1","BID 1 6","BID 2 1","INVALID"]}
+{"seed":8500078,"opponent":"probability","seat":1,"hand":[3,3,3,4,6],"history":["BID 2 1"],"actions":["BID 2 3","BID 2 3","BID 2 3","BID 3 3","BID 2 3","BID 3 3","BID 2 3","BID 3 3"]}
+{"seed":8500079,"opponent":"bayesian","seat":1,"hand":[2,2,5,6,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 5 6","BID 4 6","BID 4 6","BID 3 6","BID 4 6","BID 4 6","BID 4 6"]}
+{"seed":8500080,"opponent":"bayesian","seat":0,"hand":[4,4,4,5,5],"history":["BID 1 6","BID 2 4"],"actions":["BID 3 4","CALL","BID 3 4","BID 3 4","BID 3 4","BID 3 4","BID 2 5","BID 3 4"]}
+{"seed":8500081,"opponent":"honest","seat":0,"hand":[1,2,2,3,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 3"],"actions":["BID 2 4","BID 2 4","BID 3 2","BID 2 6","BID 3 2","BID 3 2","BID 2 6","BID 3 3"]}
+{"seed":8500082,"opponent":"bayesian","seat":1,"hand":[2,2,3,5,6],"history":["BID 2 4","BID 3 4","BID 4 4"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500083,"opponent":"probability","seat":0,"hand":[1,1,1,6,6],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 2"],"actions":["CALL","BID 3 1","BID 3 1","TIMEOUT","CALL","BID 2 3","BID 2 6","BID 2 6"]}
+{"seed":8500084,"opponent":"bold","seat":0,"hand":[2,4,4,4,6],"history":["BID 1 6","BID 2 1","BID 2 4","BID 3 1"],"actions":["BID 3 4","BID 3 4","CALL","BID 3 4","BID 3 4","CALL","BID 3 4","BID 3 4"]}
+{"seed":8500085,"opponent":"bayesian","seat":0,"hand":[2,2,3,4,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 6"],"actions":["BID 3 2","BID 3 2","BID 3 6","BID 3 2","BID 4 6","BID 3 2","INVALID","BID 3 2"]}
+{"seed":8500086,"opponent":"honest","seat":1,"hand":[1,1,3,3,5],"history":["BID 1 1"],"actions":["BID 1 2","TIMEOUT","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 4"]}
+{"seed":8500087,"opponent":"bayesian","seat":1,"hand":[3,3,3,4,4],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500088,"opponent":"bold","seat":1,"hand":[4,6,6,6,6],"history":["BID 3 4"],"actions":["BID 3 6","BID 4 6","BID 3 6","BID 3 6","BID 3 6","BID 4 6","BID 3 6","BID 4 4"]}
+{"seed":8500089,"opponent":"honest","seat":0,"hand":[1,2,4,4,5],"history":["BID 1 6","BID 2 1","BID 2 4","BID 2 5"],"actions":["BID 4 1","BID 3 5","BID 3 4","BID 3 1","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500090,"opponent":"bayesian","seat":0,"hand":[1,2,3,5,5],"history":["BID 1 5","BID 2 1"],"actions":["BID 2 5","BID 2 3","BID 2 2","BID 2 5","BID 2 5","BID 2 2","BID 2 5","BID 2 5"]}
+{"seed":8500091,"opponent":"probability","seat":1,"hand":[2,3,3,3,5],"history":["BID 2 3","BID 2 5","BID 2 6"],"actions":["BID 3 3","BID 3 3","BID 3 3","CALL","BID 3 3","BID 3 3","CALL","BID 3 3"]}
+{"seed":8500092,"opponent":"bayesian","seat":1,"hand":[1,2,2,4,6],"history":["BID 3 1"],"actions":["BID 3 2","BID 3 2","BID 3 2","BID 4 1","BID 4 1","BID 3 2","BID 3 2","BID 4 1"]}
+{"seed":8500093,"opponent":"honest","seat":1,"hand":[4,4,6,6,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 3 6","BID 1 6","BID 2 4","BID 1 6","BID 1 6","BID 1 6","BID 2 5","BID 3 4"]}
+{"seed":8500094,"opponent":"pressure","seat":0,"hand":[2,2,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 3","BID 2 3","BID 3 6","BID 2 2","BID 2 5","BID 3 6","BID 3 2","BID 2 6"]}
+{"seed":8500095,"opponent":"bayesian","seat":0,"hand":[1,3,3,5,5],"history":["BID 1 6","BID 2 3","BID 2 5","BID 2 6"],"actions":["BID 3 5","BID 3 3","BID 3 3","BID 3 1","BID 3 3","CALL","BID 3 3","BID 3 3"]}
+{"seed":8500096,"opponent":"bold","seat":0,"hand":[1,2,3,3,5],"history":["BID 1 6","BID 2 2","BID 2 3","BID 2 4"],"actions":["BID 2 5","CALL","CALL","BID 2 6","BID 3 3","BID 2 5","BID 2 6","BID 3 3"]}
+{"seed":8500097,"opponent":"honest","seat":0,"hand":[1,2,2,4,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 4","BID 2 5","BID 3 2"],"actions":["BID 4 2","BID 3 4","BID 3 3","BID 3 4","BID 4 2","BID 3 6","BID 3 4","BID 3 3"]}
+{"seed":8500098,"opponent":"probability","seat":0,"hand":[4,5,5,5,5],"history":["BID 1 6","BID 2 4","BID 2 5","BID 3 4"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","CALL","BID 3 5","BID 5 5","BID 3 5"]}
+{"seed":8500099,"opponent":"bayesian","seat":1,"hand":[1,2,3,4,5],"history":["BID 4 4","BID 5 4","BID 6 4"],"actions":["BID 7 4","CALL","CALL","INVALID","INVALID","CALL","CALL","CALL"]}
+{"seed":8500100,"opponent":"bayesian","seat":1,"hand":[1,3,3,6,6],"history":["BID 1 6"],"actions":["BID 3 3","BID 2 5","BID 3 3","BID 3 3","BID 3 6","BID 3 6","BID 2 6","BID 2 6"]}
+{"seed":8500101,"opponent":"honest","seat":1,"hand":[1,3,5,5,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500102,"opponent":"bayesian","seat":0,"hand":[3,4,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 4","BID 2 6"],"actions":["BID 3 4","BID 4 4","BID 3 6","BID 3 4","BID 3 6","BID 3 6","BID 3 6","BID 4 6"]}
+{"seed":8500103,"opponent":"probability","seat":1,"hand":[3,3,3,3,4],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","BID 4 3","BID 4 3","BID 4 3"]}
+{"seed":8500104,"opponent":"bold","seat":1,"hand":[2,5,6,6,6],"history":["BID 3 2"],"actions":["BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6"]}
+{"seed":8500105,"opponent":"bayesian","seat":1,"hand":[1,3,5,5,5],"history":["BID 2 3"],"actions":["BID 2 5","BID 3 5","BID 2 5","BID 2 5","BID 3 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500106,"opponent":"honest","seat":0,"hand":[1,2,2,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 2","BID 2 3","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 1"]}
+{"seed":8500107,"opponent":"bayesian","seat":0,"hand":[1,2,2,3,4],"history":["BID 1 6","BID 2 3"],"actions":["BID 2 5","BID 3 3","BID 3 3","BID 3 3","BID 2 4","BID 3 3","BID 3 2","BID 3 3"]}
+{"seed":8500108,"opponent":"bold","seat":0,"hand":[1,1,2,4,5],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 2"],"actions":["BID 2 5","BID 2 3","BID 3 2","BID 2 4","BID 3 1","BID 2 5","BID 2 4","BID 2 4"]}
+{"seed":8500109,"opponent":"honest","seat":1,"hand":[1,2,5,6,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 2 6","BID 1 6","BID 2 1","INVALID","BID 1 6","BID 1 6","BID 1 6"]}
+{"seed":8500110,"opponent":"bayesian","seat":1,"hand":[1,1,2,2,3],"history":["BID 4 3"],"actions":["BID 5 3","BID 5 3","CALL","CALL","BID 5 3","BID 5 3","CALL","BID 5 3"]}
+{"seed":8500111,"opponent":"probability","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 6","BID 2 3","BID 3 3","BID 2 2","BID 2 2","BID 2 6","BID 2 2","BID 3 1"]}
+{"seed":8500112,"opponent":"bayesian","seat":0,"hand":[2,2,4,5,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 5","BID 2 6","BID 3 6"],"actions":["CALL","BID 4 6","BID 4 4","BID 4 6","BID 4 1","BID 4 5","BID 4 2","BID 4 6"]}
+{"seed":8500113,"opponent":"honest","seat":0,"hand":[1,3,3,4,4],"history":["BID 1 6","BID 2 1","BID 2 3","BID 2 6"],"actions":["BID 3 1","BID 3 1","BID 3 3","BID 3 3","BID 3 3","CALL","BID 3 3","BID 3 1"]}
+{"seed":8500114,"opponent":"pressure","seat":1,"hand":[1,1,1,4,4],"history":["BID 3 1"],"actions":["BID 4 1","BID 5 1","BID 4 1","BID 5 1","BID 5 1","BID 4 1","BID 4 1","BID 5 1"]}
+{"seed":8500115,"opponent":"bayesian","seat":1,"hand":[1,1,4,5,6],"history":["BID 2 2"],"actions":["BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 2 5","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500116,"opponent":"bold","seat":1,"hand":[1,2,4,4,5],"history":["BID 3 5"],"actions":["BID 4 5","BID 4 5","BID 4 5","BID 4 5","BID 4 5","CALL","BID 4 5","BID 4 5"]}
+{"seed":8500117,"opponent":"honest","seat":1,"hand":[2,2,4,5,5],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 3","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500118,"opponent":"probability","seat":1,"hand":[1,3,4,6,6],"history":["BID 2 5"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 3 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6"]}
+{"seed":8500119,"opponent":"bayesian","seat":0,"hand":[1,1,2,2,3],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 2","BID 2 2","BID 3 1","BID 2 6","BID 2 4","BID 2 1","BID 2 1","BID 2 1"]}
+{"seed":8500120,"opponent":"bayesian","seat":1,"hand":[1,2,3,4,6],"history":["BID 2 5"],"actions":["BID 2 6","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 2 6","BID 2 6"]}
+{"seed":8500121,"opponent":"honest","seat":0,"hand":[1,2,3,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 6","BID 2 4","BID 2 2","BID 2 1","BID 2 1","BID 2 1","BID 2 3"]}
+{"seed":8500122,"opponent":"bayesian","seat":0,"hand":[1,1,3,4,4],"history":["BID 1 5","BID 1 6","BID 2 1","BID 3 1"],"actions":["BID 3 4","BID 5 1","BID 3 4","BID 3 4","BID 3 3","BID 3 4","CALL","CALL"]}
+{"seed":8500123,"opponent":"probability","seat":0,"hand":[5,5,5,6,6],"history":["BID 1 6","BID 2 1"],"actions":["BID 3 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 4 5","BID 2 6","BID 2 5"]}
+{"seed":8500124,"opponent":"bold","seat":0,"hand":[1,2,3,3,6],"history":["BID 1 5","BID 2 1","BID 2 3","BID 2 5"],"actions":["BID 3 1","CALL","BID 3 3","BID 3 5","BID 4 3","INVALID","BID 3 3","BID 3 3"]}
+{"seed":8500125,"opponent":"bayesian","seat":1,"hand":[3,3,5,5,6],"history":["BID 2 6","BID 3 6","BID 4 6"],"actions":["CALL","CALL","BID 5 6","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500126,"opponent":"honest","seat":1,"hand":[1,2,4,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1","BID 2 2","BID 2 3"],"actions":["BID 2 4","BID 2 4","BID 2 4","BID 2 6","BID 2 6","BID 2 4","CALL","CALL"]}
+{"seed":8500127,"opponent":"bayesian","seat":0,"hand":[1,3,4,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 6","BID 2 6","BID 2 5","BID 2 6","BID 2 4","BID 2 1","BID 3 4"]}
+{"seed":8500128,"opponent":"bold","seat":1,"hand":[2,3,3,3,5],"history":["BID 3 2"],"actions":["BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3"]}
+{"seed":8500129,"opponent":"honest","seat":0,"hand":[2,4,5,5,5],"history":["BID 1 6","BID 2 1","BID 2 5","BID 3 1"],"actions":["CALL","CALL","CALL","CALL","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500130,"opponent":"bayesian","seat":1,"hand":[3,4,5,6,6],"history":["BID 1 6"],"actions":["BID 2 6","BID 2 1","BID 2 6","BID 2 6","BID 3 6","BID 2 6","BID 2 1","BID 2 6"]}
+{"seed":8500131,"opponent":"probability","seat":1,"hand":[1,1,2,4,5],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 1","BID 3 5","BID 2 6","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500132,"opponent":"bayesian","seat":0,"hand":[2,2,3,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 1","BID 2 3","BID 2 2","BID 2 2"]}
+{"seed":8500133,"opponent":"honest","seat":1,"hand":[1,4,5,5,6],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 4","BID 1 4","CALL","BID 1 4","BID 1 5","BID 1 6","BID 1 4","BID 1 4"]}
+{"seed":8500134,"opponent":"pressure","seat":0,"hand":[1,1,3,4,5],"history":["BID 1 6","BID 2 3"],"actions":["BID 2 4","BID 3 3","BID 3 3","BID 2 4","BID 3 1","BID 2 4","BID 2 4","BID 2 5"]}
+{"seed":8500135,"opponent":"bayesian","seat":1,"hand":[2,3,4,4,6],"history":["BID 3 4"],"actions":["BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4"]}
+{"seed":8500136,"opponent":"bold","seat":0,"hand":[1,4,4,5,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 3 1","BID 2 3","BID 3 4","BID 2 4","BID 2 5","BID 2 4","BID 3 2"]}
+{"seed":8500137,"opponent":"honest","seat":0,"hand":[1,3,4,5,6],"history":["BID 1 6","BID 2 1","BID 2 3","BID 2 4","BID 2 5","BID 2 6","BID 3 1","BID 3 4"],"actions":["BID 4 1","BID 3 6","BID 3 6","INVALID","BID 3 5","BID 4 4","BID 3 5","BID 4 1"]}
+{"seed":8500138,"opponent":"probability","seat":0,"hand":[3,5,5,5,5],"history":["BID 1 6","BID 2 3"],"actions":["BID 3 3","BID 2 5","BID 2 5","BID 2 5","BID 3 5","BID 3 5","BID 2 5","BID 2 5"]}
+{"seed":8500139,"opponent":"bayesian","seat":0,"hand":[1,2,2,2,5],"history":["BID 1 6","BID 2 3","BID 2 4","BID 2 6"],"actions":["CALL","BID 3 2","BID 4 2","BID 3 2","CALL","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500140,"opponent":"bayesian","seat":1,"hand":[5,5,6,6,6],"history":["BID 2 6","BID 3 6","BID 4 6"],"actions":["BID 5 6","BID 5 6","BID 5 6","BID 5 6","BID 5 6","BID 5 6","CALL","BID 5 6"]}
+{"seed":8500141,"opponent":"honest","seat":1,"hand":[1,3,4,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 5","BID 2 2","BID 3 1","BID 2 5","BID 4 1","BID 2 3"]}
+{"seed":8500142,"opponent":"bayesian","seat":0,"hand":[1,2,3,3,6],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 5"],"actions":["CALL","BID 2 6","BID 3 3","BID 3 3","BID 3 3","BID 2 6","BID 3 6","INVALID"]}
+{"seed":8500143,"opponent":"probability","seat":1,"hand":[3,4,5,5,6],"history":["BID 1 6","BID 2 5","BID 2 6"],"actions":["BID 3 6","CALL","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500144,"opponent":"bold","seat":1,"hand":[2,5,5,5,5],"history":["BID 3 4"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 4 5"]}
+{"seed":8500145,"opponent":"bayesian","seat":1,"hand":[1,4,4,5,6],"history":["BID 2 4"],"actions":["BID 5 4","BID 4 4","BID 3 4","BID 4 4","BID 4 4","BID 4 4","BID 5 4","BID 4 4"]}
+{"seed":8500146,"opponent":"honest","seat":0,"hand":[1,2,4,5,5],"history":["BID 1 5","BID 1 6","BID 2 5","BID 2 6"],"actions":["BID 3 5","BID 3 5","BID 3 5","CALL","BID 3 5","CALL","CALL","CALL"]}
+{"seed":8500147,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,6],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 6","BID 3 6","BID 4 6"],"actions":["BID 5 6","BID 5 2","CALL","BID 5 6","BID 5 6","CALL","BID 5 6","CALL"]}
+{"seed":8500148,"opponent":"bold","seat":0,"hand":[1,2,2,3,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 3 1","BID 2 6","BID 2 2","BID 2 2","BID 2 2"]}
+{"seed":8500149,"opponent":"honest","seat":1,"hand":[1,2,2,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 2 1","BID 2 2","BID 2 3","BID 2 5"],"actions":["BID 2 6","BID 3 2","BID 3 1","BID 4 2","BID 3 2","BID 2 6","BID 3 2","BID 3 2"]}
+{"seed":8500150,"opponent":"bayesian","seat":1,"hand":[2,3,3,4,5],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500151,"opponent":"probability","seat":0,"hand":[2,2,2,4,4],"history":["BID 1 6","BID 2 3"],"actions":["BID 2 4","BID 2 4","BID 3 2","BID 2 4","BID 3 2","BID 3 2","BID 2 4","BID 3 2"]}
+{"seed":8500152,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,6],"history":["BID 1 5","BID 2 1"],"actions":["BID 2 3","BID 2 5","BID 3 1","BID 3 1","BID 2 3","BID 2 2","BID 3 1","BID 2 2"]}
+{"seed":8500153,"opponent":"honest","seat":0,"hand":[2,3,3,5,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 5","BID 2 2","BID 2 3","BID 2 3","BID 2 2","BID 2 1","BID 2 6","BID 3 5"]}
+{"seed":8500154,"opponent":"pressure","seat":1,"hand":[1,2,3,5,6],"history":["BID 3 3"],"actions":["BID 4 3","BID 4 3","BID 4 3","BID 4 3","BID 4 3","BID 4 3","BID 4 3","BID 4 3"]}
+{"seed":8500155,"opponent":"bayesian","seat":1,"hand":[1,1,2,4,6],"history":["BID 2 1"],"actions":["BID 4 1","BID 4 1","BID 4 1","BID 4 1","BID 2 4","BID 2 2","BID 4 1","BID 3 1"]}
+{"seed":8500156,"opponent":"bold","seat":1,"hand":[2,2,4,4,6],"history":["BID 3 6"],"actions":["BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6"]}
+{"seed":8500157,"opponent":"honest","seat":1,"hand":[2,3,4,4,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 4"]}
+{"seed":8500158,"opponent":"probability","seat":1,"hand":[3,4,4,5,6],"history":["BID 2 4"],"actions":["BID 4 4","BID 4 4","BID 5 4","BID 5 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4"]}
+{"seed":8500159,"opponent":"bayesian","seat":0,"hand":[2,2,5,5,6],"history":["BID 1 5","BID 2 3","BID 2 5","BID 3 3","BID 3 5","BID 4 3"],"actions":["CALL","BID 6 3","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500160,"opponent":"bayesian","seat":1,"hand":[1,1,3,4,6],"history":["BID 2 2"],"actions":["BID 2 3","BID 3 2","BID 3 1","BID 3 2","BID 2 6","CALL","BID 3 2","BID 3 2"]}
+{"seed":8500161,"opponent":"honest","seat":0,"hand":[1,1,3,4,4],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 2","BID 2 4","BID 2 6","BID 3 1","BID 3 2"],"actions":["BID 3 4","CALL","BID 3 4","CALL","CALL","CALL","CALL","BID 3 4"]}
+{"seed":8500162,"opponent":"bayesian","seat":0,"hand":[1,1,2,2,4],"history":["BID 1 6","BID 2 6"],"actions":["BID 3 1","BID 3 2","CALL","BID 3 6","CALL","BID 3 1","BID 3 1","BID 3 1"]}
+{"seed":8500163,"opponent":"probability","seat":0,"hand":[2,3,3,4,5],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 5","BID 2 6","BID 2 6","BID 3 5","BID 3 3","BID 3 3","BID 3 5","BID 3 5"]}
+{"seed":8500164,"opponent":"bold","seat":0,"hand":[4,4,4,4,6],"history":["BID 1 6","BID 2 2"],"actions":["BID 3 4","BID 3 4","BID 2 6","BID 2 3","BID 4 4","BID 2 5","BID 3 4","BID 2 4"]}
+{"seed":8500165,"opponent":"bayesian","seat":1,"hand":[1,3,4,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 3 4","BID 2 5","BID 2 5"]}
+{"seed":8500166,"opponent":"honest","seat":1,"hand":[3,4,5,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 1 6","BID 2 4","BID 2 3","BID 2 4","BID 1 6","BID 1 6","BID 2 1"]}
+{"seed":8500167,"opponent":"bayesian","seat":0,"hand":[1,2,4,4,6],"history":["BID 1 5","BID 2 3","BID 2 4","BID 2 5"],"actions":["BID 2 6","BID 3 4","BID 2 6","BID 3 4","BID 3 4","BID 2 6","CALL","CALL"]}
+{"seed":8500168,"opponent":"bold","seat":1,"hand":[1,1,1,2,2],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","BID 4 1"]}
+{"seed":8500169,"opponent":"honest","seat":0,"hand":[1,3,5,6,6],"history":["BID 1 5","BID 1 6","BID 2 3","BID 2 4"],"actions":["BID 2 6","CALL","BID 3 3","CALL","BID 2 6","BID 2 6","BID 3 6","CALL"]}
+{"seed":8500170,"opponent":"bayesian","seat":1,"hand":[1,1,2,3,5],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 2 6","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500171,"opponent":"probability","seat":1,"hand":[1,2,2,4,5],"history":["BID 2 6"],"actions":["BID 3 6","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500172,"opponent":"bayesian","seat":0,"hand":[1,4,4,4,5],"history":["BID 1 6","BID 2 6"],"actions":["BID 3 4","BID 3 4","BID 3 6","CALL","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500173,"opponent":"honest","seat":1,"hand":[1,2,4,4,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 3","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500174,"opponent":"pressure","seat":0,"hand":[2,3,4,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 5","BID 2 6","BID 2 5","BID 2 5","BID 2 6","BID 2 2","BID 2 5","BID 2 4"]}
+{"seed":8500175,"opponent":"bayesian","seat":1,"hand":[1,1,1,3,4],"history":["BID 2 4"],"actions":["BID 3 1","BID 3 1","BID 3 1","BID 3 1","BID 3 1","BID 3 1","CALL","BID 3 1"]}
+{"seed":8500176,"opponent":"bold","seat":0,"hand":[3,3,5,6,6],"history":["BID 1 5","BID 1 6","BID 2 3","BID 2 6"],"actions":["BID 3 6","BID 3 6","BID 3 6","BID 3 3","BID 3 6","BID 3 3","BID 3 6","BID 3 6"]}
+{"seed":8500177,"opponent":"honest","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 6","BID 2 1","BID 2 2","BID 2 3","BID 2 4","BID 2 6"],"actions":["BID 3 3","BID 3 1","BID 3 6","BID 3 2","BID 3 6","BID 3 1","BID 3 4","BID 3 2"]}
+{"seed":8500178,"opponent":"probability","seat":0,"hand":[2,4,4,5,6],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 3"]}
+{"seed":8500179,"opponent":"bayesian","seat":0,"hand":[1,1,4,4,5],"history":["BID 1 6","BID 2 6","BID 3 1","BID 3 6"],"actions":["BID 4 1","BID 4 1","CALL","BID 4 6","INVALID","CALL","CALL","CALL"]}
+{"seed":8500180,"opponent":"bayesian","seat":1,"hand":[2,2,4,4,6],"history":["BID 2 4"],"actions":["BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 3 4","BID 5 4","BID 3 4","BID 3 4"]}
+{"seed":8500181,"opponent":"honest","seat":1,"hand":[1,2,2,4,6],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 4","BID 1 4","BID 1 4","BID 1 4","BID 2 3","BID 1 4","BID 1 4","BID 1 4"]}
+{"seed":8500182,"opponent":"bayesian","seat":0,"hand":[2,3,4,5,5],"history":["BID 1 5","BID 2 5"],"actions":["BID 3 5","BID 4 5","BID 5 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500183,"opponent":"probability","seat":1,"hand":[1,2,2,4,6],"history":["BID 3 4"],"actions":["BID 4 4","BID 4 4","BID 5 4","BID 4 4","BID 4 4","BID 3 5","BID 4 4","BID 4 4"]}
+{"seed":8500184,"opponent":"bold","seat":1,"hand":[1,2,4,5,6],"history":["BID 4 4"],"actions":["BID 5 4","CALL","BID 5 4","CALL","CALL","BID 4 5","CALL","BID 5 4"]}
+{"seed":8500185,"opponent":"bayesian","seat":1,"hand":[1,2,2,3,6],"history":["BID 2 6","BID 3 6","BID 4 6"],"actions":["CALL","CALL","CALL","BID 5 6","CALL","CALL","CALL","CALL"]}
+{"seed":8500186,"opponent":"honest","seat":0,"hand":[2,2,5,5,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 5","BID 2 6","BID 2 5","BID 3 5","BID 3 2","BID 2 6","BID 3 5","BID 3 5"]}
+{"seed":8500187,"opponent":"bayesian","seat":0,"hand":[2,2,3,4,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 3 2"],"actions":["BID 6 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2","BID 4 2"]}
+{"seed":8500188,"opponent":"bold","seat":0,"hand":[2,3,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 3","BID 2 1","BID 2 6","BID 2 5","BID 2 6","BID 2 2","BID 2 1","BID 2 6"]}
+{"seed":8500189,"opponent":"honest","seat":1,"hand":[2,2,3,4,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 2 3","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2"]}
+{"seed":8500190,"opponent":"bayesian","seat":1,"hand":[1,3,4,5,6],"history":["BID 3 6","BID 4 6","BID 5 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500191,"opponent":"probability","seat":0,"hand":[2,3,3,4,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 6"],"actions":["BID 3 3","BID 3 3","BID 3 6","BID 3 6","CALL","BID 3 6","BID 3 3","CALL"]}
+{"seed":8500192,"opponent":"bayesian","seat":0,"hand":[4,4,5,5,6],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 2 3","BID 3 4","BID 2 5","BID 2 4","BID 2 4","BID 3 2","BID 2 4"]}
+{"seed":8500193,"opponent":"honest","seat":0,"hand":[2,2,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 3"],"actions":["BID 2 6","BID 2 6","CALL","BID 2 6","BID 2 5","BID 2 6","BID 3 2","CALL"]}
+{"seed":8500194,"opponent":"pressure","seat":1,"hand":[1,1,2,3,4],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500195,"opponent":"bayesian","seat":1,"hand":[2,3,4,5,6],"history":["BID 2 6","BID 3 6","BID 4 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500196,"opponent":"bold","seat":1,"hand":[2,3,3,5,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 4 1","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6"]}
+{"seed":8500197,"opponent":"honest","seat":1,"hand":[1,2,4,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 1","BID 2 4","BID 2 1","BID 2 5","BID 2 5","BID 2 1","BID 2 1"]}
+{"seed":8500198,"opponent":"probability","seat":1,"hand":[1,2,4,4,5],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500199,"opponent":"bayesian","seat":0,"hand":[3,5,5,5,5],"history":["BID 1 6","BID 2 3"],"actions":["BID 4 5","BID 3 5","BID 2 5","BID 3 5","BID 2 5","BID 3 5","BID 3 5","BID 2 4"]}
+{"seed":8500200,"opponent":"bayesian","seat":0,"hand":[1,3,3,3,4],"history":["BID 1 6","BID 2 2","BID 2 3","BID 2 4"],"actions":["BID 2 5","BID 3 3","BID 3 1","BID 2 5","BID 3 3","BID 3 3","BID 3 2","BID 3 3"]}
+{"seed":8500201,"opponent":"honest","seat":0,"hand":[2,3,4,4,4],"history":["BID 1 6","BID 2 2"],"actions":["BID 3 4","BID 3 4","BID 2 3","BID 2 3","BID 2 4","BID 2 3","CALL","BID 2 4"]}
+{"seed":8500202,"opponent":"bayesian","seat":1,"hand":[2,3,3,5,6],"history":["BID 3 6","BID 4 6","BID 5 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500203,"opponent":"probability","seat":0,"hand":[1,2,3,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 3 1","BID 2 3","BID 2 2","BID 2 2","BID 2 2","BID 2 6","BID 2 2"]}
+{"seed":8500204,"opponent":"bold","seat":0,"hand":[2,2,3,3,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 3","BID 3 2","BID 2 3","BID 4 2","BID 2 3","BID 3 2","BID 2 3","BID 3 3"]}
+{"seed":8500205,"opponent":"bayesian","seat":0,"hand":[1,2,3,5,6],"history":["BID 1 5","BID 1 6","BID 2 5","BID 2 6","BID 3 5","BID 3 6"],"actions":["BID 4 6","CALL","CALL","CALL","CALL","BID 4 5","CALL","BID 4 5"]}
+{"seed":8500206,"opponent":"honest","seat":1,"hand":[1,3,3,4,4],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500207,"opponent":"bayesian","seat":1,"hand":[1,1,2,3,5],"history":["BID 2 4","BID 3 4","BID 4 4"],"actions":["CALL","BID 4 6","CALL","CALL","CALL","CALL","INVALID","BID 5 1"]}
+{"seed":8500208,"opponent":"bold","seat":1,"hand":[2,4,4,6,6],"history":["BID 3 2"],"actions":["BID 3 4","BID 4 2","BID 3 4","BID 3 4","BID 4 2","BID 3 6","BID 3 4","BID 3 4"]}
+{"seed":8500209,"opponent":"honest","seat":0,"hand":[1,3,3,4,5],"history":["BID 1 6","BID 2 1","BID 2 3","BID 2 5"],"actions":["BID 3 3","BID 4 5","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 5"]}
+{"seed":8500210,"opponent":"bayesian","seat":0,"hand":[1,2,2,4,5],"history":["BID 1 6","BID 2 6","BID 3 2","BID 3 6"],"actions":["CALL","CALL","BID 4 1","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500211,"opponent":"probability","seat":1,"hand":[1,4,4,5,5],"history":["BID 3 5"],"actions":["BID 4 5","BID 5 5","BID 4 5","BID 4 1","BID 4 5","BID 4 5","BID 4 1","BID 4 5"]}
+{"seed":8500212,"opponent":"bayesian","seat":1,"hand":[1,3,3,3,5],"history":["BID 2 4"],"actions":["CALL","BID 3 4","CALL","BID 3 4","BID 3 3","BID 3 3","BID 3 4","BID 2 5"]}
+{"seed":8500213,"opponent":"honest","seat":1,"hand":[1,3,5,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 2 1","BID 2 3"],"actions":["BID 2 5","BID 2 5","BID 3 5","BID 3 5","BID 2 4","BID 2 5","BID 3 3","BID 2 5"]}
+{"seed":8500214,"opponent":"pressure","seat":0,"hand":[1,4,5,5,5],"history":["BID 1 6","BID 2 6"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 6","BID 3 5"]}
+{"seed":8500215,"opponent":"bayesian","seat":0,"hand":[1,2,2,3,6],"history":["BID 1 5","BID 2 5"],"actions":["BID 3 2","BID 2 6","BID 3 2","BID 3 2","BID 3 5","BID 2 6","BID 4 5","BID 2 6"]}
+{"seed":8500216,"opponent":"bold","seat":0,"hand":[1,2,3,6,6],"history":["BID 1 5","BID 2 4"],"actions":["BID 2 5","BID 2 6","BID 2 6","BID 2 6","BID 3 6","BID 2 6","BID 2 6","BID 3 4"]}
+{"seed":8500217,"opponent":"honest","seat":0,"hand":[1,4,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 2","BID 3 6","BID 2 1","BID 2 1","BID 2 5","BID 2 4","BID 2 4"]}
+{"seed":8500218,"opponent":"probability","seat":0,"hand":[1,2,3,3,6],"history":["BID 1 5","BID 1 6","BID 2 3","BID 2 4","BID 2 6","BID 3 4"],"actions":["CALL","BID 4 3","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500219,"opponent":"bayesian","seat":1,"hand":[1,1,4,5,6],"history":["BID 2 4"],"actions":["BID 3 4","BID 3 4","BID 3 4","BID 4 4","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500220,"opponent":"bayesian","seat":0,"hand":[2,3,5,5,6],"history":["BID 1 5","BID 2 2"],"actions":["BID 2 4","BID 2 3","BID 2 5","BID 2 3","BID 2 6","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500221,"opponent":"honest","seat":1,"hand":[3,3,4,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 2"],"actions":["CALL","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3"]}
+{"seed":8500222,"opponent":"bayesian","seat":1,"hand":[1,4,5,6,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 3 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6"]}
+{"seed":8500223,"opponent":"probability","seat":1,"hand":[1,3,3,5,6],"history":["BID 3 1"],"actions":["BID 3 3","BID 3 3","BID 3 3","BID 4 1","BID 3 3","BID 3 3","BID 3 3","BID 3 3"]}
+{"seed":8500224,"opponent":"bold","seat":1,"hand":[2,2,3,4,5],"history":["BID 3 5"],"actions":["BID 4 5","BID 4 5","BID 4 5","BID 4 5","BID 4 5","BID 4 5","BID 4 5","BID 4 5"]}
+{"seed":8500225,"opponent":"bayesian","seat":0,"hand":[1,1,2,5,5],"history":["BID 1 5","BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 3 4","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500226,"opponent":"honest","seat":0,"hand":[1,4,5,6,6],"history":["BID 1 5","BID 1 6","BID 2 6","BID 3 2"],"actions":["CALL","BID 3 6","CALL","CALL","BID 3 6","CALL","CALL","CALL"]}
+{"seed":8500227,"opponent":"bayesian","seat":1,"hand":[4,4,4,6,6],"history":["BID 2 5"],"actions":["BID 2 6","BID 2 6","BID 3 4","BID 2 6","BID 2 6","BID 4 4","BID 2 6","BID 2 6"]}
+{"seed":8500228,"opponent":"bold","seat":0,"hand":[2,3,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 6","BID 3 3"],"actions":["BID 5 6","BID 3 6","BID 3 6","BID 4 3","BID 4 3","BID 3 6","BID 3 6","BID 3 6"]}
+{"seed":8500229,"opponent":"honest","seat":1,"hand":[2,3,4,5,5],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 4","BID 1 4","BID 2 1","BID 1 5","BID 1 4","BID 1 4","BID 1 5","BID 1 4"]}
+{"seed":8500230,"opponent":"bayesian","seat":0,"hand":[1,1,3,4,6],"history":["BID 1 5","BID 1 6","BID 2 1","BID 2 4"],"actions":["BID 2 6","BID 3 1","BID 2 5","BID 2 5","BID 3 4","BID 2 6","BID 2 6","BID 2 5"]}
+{"seed":8500231,"opponent":"probability","seat":0,"hand":[2,2,6,6,6],"history":["BID 1 5","BID 2 4"],"actions":["BID 3 6","BID 3 6","BID 3 4","BID 3 6","BID 2 5","BID 2 5","BID 2 6","BID 2 6"]}
+{"seed":8500232,"opponent":"bayesian","seat":1,"hand":[2,4,4,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500233,"opponent":"honest","seat":0,"hand":[2,2,3,4,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 3","BID 2 3","BID 3 2","BID 2 4","BID 3 2","BID 5 2","BID 2 3","BID 3 2"]}
+{"seed":8500234,"opponent":"pressure","seat":1,"hand":[3,3,4,5,6],"history":["BID 3 4"],"actions":["BID 4 4","BID 4 4","CALL","BID 4 4","BID 3 5","BID 3 5","BID 4 4","INVALID"]}
+{"seed":8500235,"opponent":"bayesian","seat":0,"hand":[1,2,2,4,6],"history":["BID 1 5","BID 2 3"],"actions":["BID 4 3","BID 2 6","BID 3 2","BID 2 6","BID 2 4","BID 2 5","BID 2 5","BID 2 4"]}
+{"seed":8500236,"opponent":"bold","seat":1,"hand":[1,1,2,3,6],"history":["BID 3 4"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500237,"opponent":"honest","seat":1,"hand":[1,3,3,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 3 3","BID 2 3","BID 3 1","BID 2 3","BID 2 3","BID 2 3","BID 2 2","BID 2 3"]}
+{"seed":8500238,"opponent":"probability","seat":1,"hand":[2,3,5,5,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 3 6","BID 3 6","BID 3 5","BID 3 6","BID 3 6","BID 3 6","BID 3 6"]}
+{"seed":8500239,"opponent":"bayesian","seat":1,"hand":[3,3,4,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500240,"opponent":"bayesian","seat":0,"hand":[1,3,3,4,4],"history":["BID 1 6","BID 2 3","BID 2 4","BID 2 6"],"actions":["BID 4 3","BID 3 3","BID 3 4","BID 4 3","BID 3 3","BID 3 4","BID 3 4","CALL"]}
+{"seed":8500241,"opponent":"honest","seat":0,"hand":[1,2,3,6,6],"history":["BID 1 5","BID 1 6","BID 2 5","BID 3 5"],"actions":["BID 3 6","BID 3 6","CALL","CALL","BID 3 6","CALL","BID 3 6","CALL"]}
+{"seed":8500242,"opponent":"bayesian","seat":1,"hand":[1,4,5,6,6],"history":["BID 2 1"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 3 1","BID 3 1","BID 2 6"]}
+{"seed":8500243,"opponent":"probability","seat":0,"hand":[2,4,6,6,6],"history":["BID 1 5","BID 2 2"],"actions":["BID 2 6","BID 2 6","BID 4 6","BID 3 2","BID 3 6","BID 2 6","BID 2 6","BID 2 6"]}
+{"seed":8500244,"opponent":"bold","seat":0,"hand":[1,4,4,5,6],"history":["BID 1 6","BID 2 5","BID 2 6","BID 3 6"],"actions":["CALL","BID 4 6","BID 4 6","BID 4 5","CALL","BID 4 4","BID 5 6","CALL"]}
+{"seed":8500245,"opponent":"bayesian","seat":0,"hand":[1,2,3,3,5],"history":["BID 1 6","BID 2 6"],"actions":["BID 3 1","BID 3 6","BID 3 6","CALL","CALL","BID 3 3","BID 3 3","BID 3 6"]}
+{"seed":8500246,"opponent":"honest","seat":1,"hand":[1,4,4,6,6],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 6","BID 1 4","BID 1 4","BID 1 6","BID 1 5","BID 1 4","BID 1 4","BID 1 4"]}
+{"seed":8500247,"opponent":"bayesian","seat":1,"hand":[3,4,4,4,6],"history":["BID 2 2"],"actions":["BID 4 3","BID 2 4","BID 3 2","BID 3 2","BID 2 4","BID 2 5","BID 3 2","BID 3 4"]}
+{"seed":8500248,"opponent":"bold","seat":1,"hand":[4,4,4,5,5],"history":["BID 4 2"],"actions":["BID 4 4","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500249,"opponent":"honest","seat":0,"hand":[1,1,2,3,4],"history":["BID 1 6","BID 2 3","BID 3 3","BID 3 4"],"actions":["CALL","BID 3 6","BID 4 1","BID 4 1","BID 4 6","BID 3 5","BID 4 3","BID 4 1"]}
+{"seed":8500250,"opponent":"bayesian","seat":0,"hand":[1,2,4,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 4","BID 2 4","BID 2 2","BID 2 4","BID 2 4","BID 2 2","BID 2 4","BID 2 4"]}
+{"seed":8500251,"opponent":"probability","seat":1,"hand":[2,2,2,5,6],"history":["BID 2 4"],"actions":["BID 3 2","BID 3 4","BID 3 2","BID 3 4","BID 3 2","BID 4 2","BID 3 2","BID 4 2"]}
+{"seed":8500252,"opponent":"bayesian","seat":1,"hand":[1,1,3,4,6],"history":["BID 2 1"],"actions":["BID 4 1","BID 4 1","BID 3 1","BID 2 3","BID 4 1","BID 3 3","BID 4 1","BID 3 1"]}
+{"seed":8500253,"opponent":"honest","seat":1,"hand":[1,4,4,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 2","BID 2 1","BID 2 5","BID 2 1","BID 2 1","BID 2 2","BID 2 4"]}
+{"seed":8500254,"opponent":"pressure","seat":0,"hand":[2,4,4,4,6],"history":["BID 1 6","BID 2 3","BID 2 4","BID 2 6"],"actions":["BID 3 4","BID 3 4","BID 3 4","INVALID","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500255,"opponent":"bayesian","seat":0,"hand":[1,1,4,5,6],"history":["BID 1 5","BID 2 3"],"actions":["BID 2 5","BID 2 5","BID 2 6","INVALID","BID 4 3","INVALID","INVALID","BID 2 5"]}
+{"seed":8500256,"opponent":"bold","seat":0,"hand":[2,3,3,3,5],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 5","BID 2 6","BID 2 6","BID 3 3","BID 3 5","BID 3 3","BID 3 3","BID 2 6"]}
+{"seed":8500257,"opponent":"honest","seat":0,"hand":[2,2,2,5,6],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 3","BID 2 2"]}
+{"seed":8500258,"opponent":"probability","seat":0,"hand":[1,2,2,4,5],"history":["BID 1 6","BID 2 5","BID 3 5","BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500259,"opponent":"bayesian","seat":1,"hand":[2,2,3,3,3],"history":["BID 2 3"],"actions":["BID 3 3","BID 3 3","BID 2 4","BID 3 3","BID 3 3","BID 5 3","BID 3 3","BID 5 3"]}
+{"seed":8500260,"opponent":"bayesian","seat":0,"hand":[2,2,3,3,4],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 3 2","BID 2 2","BID 2 2","BID 2 2","BID 2 3","BID 3 2","BID 2 2"]}
+{"seed":8500261,"opponent":"honest","seat":1,"hand":[1,2,4,4,5],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 6","BID 1 6","BID 1 4","BID 3 4","BID 1 6","BID 1 4","BID 1 4","BID 1 5"]}
+{"seed":8500262,"opponent":"bayesian","seat":1,"hand":[2,3,4,6,6],"history":["BID 2 5"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6"]}
+{"seed":8500263,"opponent":"probability","seat":1,"hand":[2,2,5,5,5],"history":["BID 2 5"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 2 6","BID 5 5","BID 3 5"]}
+{"seed":8500264,"opponent":"bold","seat":1,"hand":[1,2,4,4,5],"history":["BID 4 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500265,"opponent":"bayesian","seat":0,"hand":[3,4,6,6,6],"history":["BID 1 5","BID 2 1"],"actions":["BID 4 6","BID 2 3","BID 2 6","BID 2 4","BID 2 6","BID 2 6","BID 2 6","BID 2 6"]}
+{"seed":8500266,"opponent":"honest","seat":0,"hand":[3,3,3,4,6],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3","BID 2 3"]}
+{"seed":8500267,"opponent":"bayesian","seat":1,"hand":[2,3,4,6,6],"history":["BID 3 5"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500268,"opponent":"bold","seat":0,"hand":[1,1,1,3,6],"history":["BID 1 6","BID 2 2","BID 3 1","BID 3 2"],"actions":["CALL","CALL","BID 4 1","BID 4 1","CALL","CALL","BID 4 1","BID 3 3"]}
+{"seed":8500269,"opponent":"honest","seat":1,"hand":[1,1,3,4,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 2 1","BID 2 2"],"actions":["CALL","CALL","BID 2 4","CALL","CALL","CALL","BID 2 6","BID 2 3"]}
+{"seed":8500270,"opponent":"bayesian","seat":0,"hand":[1,2,4,5,5],"history":["BID 1 5","BID 2 2"],"actions":["BID 3 5","BID 2 5","BID 2 5","BID 2 4","BID 2 3","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500271,"opponent":"probability","seat":0,"hand":[2,3,3,6,6],"history":["BID 1 5","BID 2 1"],"actions":["BID 2 3","BID 2 3","BID 2 4","BID 2 3","BID 2 6","BID 2 3","BID 2 3","BID 2 3"]}
+{"seed":8500272,"opponent":"bayesian","seat":1,"hand":[1,5,5,6,6],"history":["BID 2 6"],"actions":["BID 4 6","BID 4 6","BID 3 6","BID 3 5","BID 4 6","BID 4 6","CALL","BID 5 6"]}
+{"seed":8500273,"opponent":"honest","seat":0,"hand":[1,3,3,5,5],"history":["BID 1 6","BID 2 1","BID 2 3","BID 2 6"],"actions":["BID 3 3","INVALID","CALL","CALL","BID 3 3","BID 3 3","BID 4 3","BID 3 3"]}
+{"seed":8500274,"opponent":"pressure","seat":1,"hand":[2,3,3,4,4],"history":["BID 3 2"],"actions":["BID 4 2","BID 3 3","BID 3 3","BID 4 2","BID 3 3","BID 3 3","BID 3 4","BID 3 3"]}
+{"seed":8500275,"opponent":"bayesian","seat":0,"hand":[1,2,2,6,6],"history":["BID 2 6","BID 3 6"],"actions":["BID 4 6","BID 4 6","BID 4 2","BID 4 6","BID 4 6","BID 4 6","BID 4 6","CALL"]}
+{"seed":8500276,"opponent":"bold","seat":1,"hand":[2,3,4,4,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6","BID 3 6"]}
+{"seed":8500277,"opponent":"honest","seat":1,"hand":[1,1,3,4,5],"history":["BID 1 1"],"actions":["BID 1 2","BID 3 1","BID 1 2","BID 1 2","BID 1 2","BID 1 3","BID 1 2","BID 1 2"]}
+{"seed":8500278,"opponent":"probability","seat":1,"hand":[2,3,5,6,6],"history":["BID 2 4"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 3 4","BID 3 6","BID 3 4"]}
+{"seed":8500279,"opponent":"bayesian","seat":1,"hand":[3,4,4,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 4 4","BID 2 5","BID 2 5"]}
+{"seed":8500280,"opponent":"bayesian","seat":0,"hand":[1,1,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 6","BID 3 6"],"actions":["BID 4 1","CALL","BID 4 6","BID 5 6","BID 4 6","CALL","BID 4 6","CALL"]}
+{"seed":8500281,"opponent":"honest","seat":0,"hand":[3,4,4,5,6],"history":["BID 1 6","BID 2 2","BID 2 4","BID 3 2"],"actions":["CALL","BID 3 4","BID 3 4","BID 3 4","BID 3 4","BID 3 4","BID 4 2","BID 3 4"]}
+{"seed":8500282,"opponent":"bayesian","seat":1,"hand":[1,1,2,5,5],"history":["BID 2 5"],"actions":["BID 3 5","BID 2 6","BID 4 5","BID 3 5","BID 3 1","BID 3 1","BID 3 1","BID 3 1"]}
+{"seed":8500283,"opponent":"probability","seat":0,"hand":[2,2,3,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 3","BID 2 2","BID 3 2","BID 2 6","BID 2 2","BID 2 2","BID 2 6"]}
+{"seed":8500284,"opponent":"bold","seat":0,"hand":[2,4,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 4","BID 2 5","BID 2 6","BID 3 5"],"actions":["CALL","BID 3 6","CALL","BID 3 6","CALL","CALL","CALL","BID 3 6"]}
+{"seed":8500285,"opponent":"bayesian","seat":0,"hand":[2,2,2,3,6],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 2","BID 3 2","BID 2 6","BID 3 5","BID 3 2","BID 2 6","BID 3 2","BID 2 6"]}
+{"seed":8500286,"opponent":"honest","seat":1,"hand":[2,2,3,5,5],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 3","BID 1 2","BID 1 2","BID 2 2","BID 1 3","BID 1 3"]}
+{"seed":8500287,"opponent":"bayesian","seat":1,"hand":[3,4,4,4,6],"history":["BID 2 5"],"actions":["BID 3 4","BID 3 4","BID 3 4","BID 2 6","BID 3 4","BID 3 4","BID 3 5","BID 2 6"]}
+{"seed":8500288,"opponent":"bold","seat":1,"hand":[1,4,4,5,5],"history":["BID 3 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500289,"opponent":"honest","seat":0,"hand":[4,4,4,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 3 4","BID 3 4","BID 2 4","BID 2 5","BID 2 4","BID 2 4","BID 3 4"]}
+{"seed":8500290,"opponent":"bayesian","seat":0,"hand":[1,2,3,3,5],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 3","BID 2 6","BID 2 6","BID 3 5","BID 3 5","BID 3 3","BID 3 5","BID 2 6"]}
+{"seed":8500291,"opponent":"probability","seat":1,"hand":[2,2,4,6,6],"history":["BID 3 5"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500292,"opponent":"bayesian","seat":1,"hand":[1,2,3,5,6],"history":["BID 2 4","BID 3 4","BID 4 4"],"actions":["CALL","BID 4 5","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500293,"opponent":"honest","seat":1,"hand":[1,1,1,3,6],"history":["BID 1 1"],"actions":["BID 2 2","BID 1 2","BID 1 2","BID 1 2","BID 4 1","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500294,"opponent":"pressure","seat":0,"hand":[1,2,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 6","BID 2 4","BID 2 2","BID 2 1","BID 2 1","BID 2 2","BID 2 6"]}
+{"seed":8500295,"opponent":"bayesian","seat":0,"hand":[2,3,3,3,4],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 2 6","BID 2 6","BID 3 3","BID 3 3"]}
+{"seed":8500296,"opponent":"bold","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 5","BID 2 4","BID 3 2","BID 2 6","BID 2 4","BID 2 3","BID 2 6","TIMEOUT"]}
+{"seed":8500297,"opponent":"honest","seat":0,"hand":[2,2,4,6,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 3"],"actions":["BID 2 6","BID 2 6","CALL","BID 2 6","BID 3 6","BID 3 2","BID 2 6","BID 2 6"]}
+{"seed":8500298,"opponent":"probability","seat":0,"hand":[2,2,2,3,5],"history":["BID 1 6","BID 2 3"],"actions":["BID 2 5","BID 3 3","BID 3 2","BID 4 2","BID 2 4","BID 3 2","BID 3 3","BID 3 2"]}
+{"seed":8500299,"opponent":"bayesian","seat":1,"hand":[1,1,2,5,6],"history":["BID 2 4"],"actions":["BID 3 4","BID 3 4","BID 3 4","BID 4 4","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500300,"opponent":"bayesian","seat":1,"hand":[1,4,5,5,5],"history":["BID 4 4","BID 5 4","BID 6 4"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500301,"opponent":"honest","seat":1,"hand":[1,1,3,3,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 2 1","BID 1 6","BID 2 6","BID 2 2","BID 1 6","BID 1 6","BID 2 1"]}
+{"seed":8500302,"opponent":"bayesian","seat":0,"hand":[1,2,3,5,6],"history":["BID 1 5","BID 1 6","BID 2 2","BID 2 5","BID 3 5","BID 4 5"],"actions":["BID 5 5","BID 5 5","BID 5 5","CALL","BID 5 5","CALL","BID 5 5","BID 4 6"]}
+{"seed":8500303,"opponent":"probability","seat":1,"hand":[1,2,3,4,6],"history":["BID 3 5"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500304,"opponent":"bold","seat":1,"hand":[1,2,3,5,6],"history":["BID 3 4"],"actions":["CALL","CALL","CALL","CALL","BID 3 6","CALL","CALL","CALL"]}
+{"seed":8500305,"opponent":"bayesian","seat":1,"hand":[2,3,3,6,6],"history":["BID 2 1"],"actions":["BID 2 3","BID 2 6","BID 2 3","BID 2 6","BID 2 3","BID 2 3","BID 2 3","BID 2 3"]}
+{"seed":8500306,"opponent":"honest","seat":0,"hand":[4,4,4,5,5],"history":["BID 1 6","BID 2 1","BID 2 5","BID 3 2"],"actions":["CALL","CALL","CALL","BID 3 4","BID 3 5","CALL","BID 3 4","BID 3 5"]}
+{"seed":8500307,"opponent":"bayesian","seat":0,"hand":[2,3,4,5,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 3","BID 2 2","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500308,"opponent":"bold","seat":0,"hand":[1,2,2,3,4],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2"]}
+{"seed":8500309,"opponent":"honest","seat":1,"hand":[1,4,5,5,6],"history":["BID 1 1","BID 1 2","BID 1 3"],"actions":["BID 1 4","BID 1 6","BID 1 4","BID 2 1","INVALID","BID 1 4","BID 1 4","BID 1 5"]}
+{"seed":8500310,"opponent":"bayesian","seat":1,"hand":[3,4,4,5,6],"history":["BID 3 6","BID 4 6","BID 5 6"],"actions":["INVALID","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500311,"opponent":"probability","seat":0,"hand":[1,3,4,6,6],"history":["BID 1 5","BID 2 1"],"actions":["BID 2 5","BID 3 1","BID 2 6","BID 2 6","BID 2 3","BID 2 5","BID 2 6","BID 2 6"]}
+{"seed":8500312,"opponent":"bayesian","seat":0,"hand":[4,4,4,4,5],"history":["BID 1 6","BID 2 4"],"actions":["BID 3 4","BID 5 4","BID 6 4","BID 4 4","BID 2 5","BID 4 4","BID 5 4","BID 2 5"]}
+{"seed":8500313,"opponent":"honest","seat":0,"hand":[3,3,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 3","BID 2 3","BID 2 2","BID 2 6","BID 2 6","BID 2 3","BID 2 1","BID 2 6"]}
+{"seed":8500314,"opponent":"pressure","seat":1,"hand":[1,3,4,5,6],"history":["BID 3 1"],"actions":["BID 4 1","CALL","BID 4 1","BID 4 1","BID 3 3","BID 4 1","BID 3 3","BID 4 1"]}
+{"seed":8500315,"opponent":"bayesian","seat":1,"hand":[1,2,3,4,6],"history":["BID 2 4"],"actions":["BID 3 4","BID 3 4","BID 3 4","BID 3 4","BID 3 3","BID 3 4","BID 3 4","BID 2 6"]}
+{"seed":8500316,"opponent":"bold","seat":1,"hand":[2,4,4,5,5],"history":["BID 3 4"],"actions":["BID 3 5","BID 4 4","BID 5 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4","BID 4 4"]}
+{"seed":8500317,"opponent":"honest","seat":1,"hand":[3,4,5,6,6],"history":["BID 1 1"],"actions":["BID 1 3","BID 1 5","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500318,"opponent":"probability","seat":1,"hand":[1,2,3,3,4],"history":["BID 2 3"],"actions":["BID 4 3","BID 3 3","BID 4 3","BID 4 3","BID 3 3","BID 4 3","BID 4 3","BID 4 3"]}
+{"seed":8500319,"opponent":"bayesian","seat":0,"hand":[2,4,5,5,5],"history":["BID 1 6","BID 2 6","BID 3 5","BID 3 6"],"actions":["INVALID","CALL","CALL","CALL","BID 4 1","BID 4 5","BID 4 5","CALL"]}
+{"seed":8500320,"opponent":"bayesian","seat":1,"hand":[1,1,3,5,5],"history":["BID 2 3"],"actions":["BID 3 3","BID 3 3","BID 2 5","CALL","BID 2 5","BID 2 5","BID 3 3","BID 3 1"]}
+{"seed":8500321,"opponent":"honest","seat":0,"hand":[1,2,2,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 6","BID 2 2","BID 2 2","BID 2 1","BID 2 6","BID 2 6","BID 2 6","BID 2 2"]}
+{"seed":8500322,"opponent":"bayesian","seat":0,"hand":[2,3,4,4,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 4","BID 2 3","BID 3 2","BID 2 3"]}
+{"seed":8500323,"opponent":"probability","seat":0,"hand":[1,2,3,5,5],"history":["BID 1 5","BID 1 6","BID 2 5","BID 2 6"],"actions":["BID 3 5","BID 3 5","BID 3 5","CALL","CALL","CALL","BID 3 5","BID 3 5"]}
+{"seed":8500324,"opponent":"bold","seat":0,"hand":[2,3,4,5,5],"history":["BID 1 5","BID 2 3"],"actions":["BID 2 5","INVALID","BID 2 5","BID 2 5","BID 2 5","BID 2 5","INVALID","BID 2 5"]}
+{"seed":8500325,"opponent":"bayesian","seat":1,"hand":[1,2,4,5,5],"history":["BID 2 4"],"actions":["BID 3 5","BID 2 5","BID 2 5","BID 3 4","BID 2 5","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500326,"opponent":"honest","seat":1,"hand":[1,2,2,5,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 2","BID 2 3"]}
+{"seed":8500327,"opponent":"bayesian","seat":0,"hand":[1,3,3,3,5],"history":["BID 1 6","BID 2 4","BID 2 5","BID 2 6"],"actions":["BID 3 4","BID 3 6","BID 4 3","BID 6 3","BID 3 3","CALL","BID 4 3","INVALID"]}
+{"seed":8500328,"opponent":"bold","seat":1,"hand":[2,3,3,4,6],"history":["BID 3 5"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500329,"opponent":"honest","seat":0,"hand":[1,4,6,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 3 6","BID 2 6","BID 2 1","BID 2 6","BID 2 6","BID 2 6","BID 2 5"]}
+{"seed":8500330,"opponent":"bayesian","seat":1,"hand":[1,3,4,5,6],"history":["BID 2 1"],"actions":["BID 3 1","BID 4 1","BID 3 1","BID 2 3","BID 3 1","BID 2 3","BID 3 1","BID 3 1"]}
+{"seed":8500331,"opponent":"probability","seat":1,"hand":[1,1,2,5,5],"history":["BID 2 3"],"actions":["BID 2 5","BID 3 1","BID 2 5","BID 3 3","BID 2 5","BID 2 5","BID 2 4","BID 2 5"]}
+{"seed":8500332,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,6],"history":["BID 1 5","BID 2 4"],"actions":["BID 3 4","BID 2 5","INVALID","BID 2 6","BID 3 4","BID 2 5","BID 2 5","BID 2 5"]}
+{"seed":8500333,"opponent":"honest","seat":1,"hand":[1,1,2,6,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 2 6","BID 2 6","BID 2 2","BID 3 1","BID 2 6","BID 2 6","BID 2 2","BID 2 2"]}
+{"seed":8500334,"opponent":"pressure","seat":0,"hand":[3,4,4,5,6],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 3","BID 2 4","BID 2 3","BID 2 2","BID 2 4","BID 2 4","BID 2 3","BID 3 4"]}
+{"seed":8500335,"opponent":"bayesian","seat":1,"hand":[4,4,5,6,6],"history":["BID 2 6"],"actions":["BID 4 6","BID 3 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 3 6"]}
+{"seed":8500336,"opponent":"bold","seat":0,"hand":[2,3,4,5,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 2","BID 3 5","BID 2 2","BID 2 2","BID 2 3"]}
+{"seed":8500337,"opponent":"honest","seat":0,"hand":[1,3,5,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 6","BID 2 5","BID 3 5","BID 3 5","BID 2 5","BID 2 6","BID 2 1","BID 2 5"]}
+{"seed":8500338,"opponent":"probability","seat":0,"hand":[1,2,4,4,5],"history":["BID 1 6","BID 2 2","BID 2 4","BID 3 2"],"actions":["BID 3 4","BID 5 2","BID 3 4","CALL","BID 3 4","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500339,"opponent":"bayesian","seat":0,"hand":[1,2,2,4,6],"history":["BID 1 5","BID 2 3","BID 3 3","BID 4 3"],"actions":["CALL","CALL","CALL","CALL","CALL","BID 5 3","CALL","BID 4 4"]}
+{"seed":8500340,"opponent":"bayesian","seat":1,"hand":[2,3,3,5,5],"history":["BID 2 4"],"actions":["BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 5","BID 2 6","BID 3 4"]}
+{"seed":8500341,"opponent":"honest","seat":1,"hand":[4,5,5,6,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 4","BID 1 2","BID 1 2","BID 1 2","BID 1 3","BID 1 2","BID 1 2"]}
+{"seed":8500342,"opponent":"bayesian","seat":0,"hand":[1,2,2,2,5],"history":["BID 1 6","BID 2 5"],"actions":["BID 3 2","BID 2 6","BID 3 2","BID 2 6","BID 3 2","BID 2 6","BID 2 6","BID 3 2"]}
+{"seed":8500343,"opponent":"probability","seat":1,"hand":[1,2,5,6,6],"history":["BID 2 6"],"actions":["BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6","BID 4 6"]}
+{"seed":8500344,"opponent":"bold","seat":1,"hand":[2,2,2,4,5],"history":["BID 4 6"],"actions":["CALL","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500345,"opponent":"bayesian","seat":1,"hand":[4,5,5,6,6],"history":["BID 2 3"],"actions":["BID 2 5","BID 2 5","BID 2 6","BID 2 6","BID 2 5","BID 2 5","BID 3 3","BID 3 3"]}
+{"seed":8500346,"opponent":"honest","seat":0,"hand":[1,3,3,5,6],"history":["BID 1 5","BID 1 6","BID 2 3","BID 2 4"],"actions":["CALL","BID 2 5","BID 3 3","CALL","BID 2 6","BID 2 6","BID 2 6","CALL"]}
+{"seed":8500347,"opponent":"bayesian","seat":0,"hand":[2,2,3,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 5","BID 2 2","BID 2 2","BID 2 1","BID 2 1","BID 2 2","TIMEOUT"]}
+{"seed":8500348,"opponent":"bold","seat":0,"hand":[2,3,5,5,6],"history":["BID 1 5","BID 1 6","BID 2 5","BID 2 6"],"actions":["BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5"]}
+{"seed":8500349,"opponent":"honest","seat":1,"hand":[2,4,6,6,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 1 6","BID 2 4","BID 1 6","BID 1 6","BID 1 6","BID 1 6","BID 1 6"]}
+{"seed":8500350,"opponent":"bayesian","seat":1,"hand":[2,2,4,6,6],"history":["BID 2 3"],"actions":["BID 3 3","BID 3 3","BID 3 3","BID 3 2","BID 2 6","BID 3 3","BID 2 6","BID 3 3"]}
+{"seed":8500351,"opponent":"probability","seat":0,"hand":[2,2,3,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 2","BID 2 2","BID 2 5","BID 2 2","BID 2 2","BID 2 1","BID 2 2"]}
+{"seed":8500352,"opponent":"bayesian","seat":0,"hand":[1,2,3,4,4],"history":["BID 1 6","BID 2 3","BID 2 4","BID 2 6"],"actions":["CALL","BID 3 4","BID 3 6","BID 3 4","BID 3 4","CALL","BID 3 4","BID 3 5"]}
+{"seed":8500353,"opponent":"honest","seat":0,"hand":[4,4,4,5,6],"history":["BID 1 6","BID 2 2","BID 3 4","BID 3 5"],"actions":["BID 4 4","BID 3 6","BID 4 4","BID 4 4","BID 4 4","BID 5 4","BID 4 4","BID 5 4"]}
+{"seed":8500354,"opponent":"pressure","seat":1,"hand":[3,4,4,4,5],"history":["BID 2 5"],"actions":["BID 4 5","BID 3 4","BID 3 5","BID 3 5","BID 3 5","BID 3 4","BID 3 4","BID 3 4"]}
+{"seed":8500355,"opponent":"bayesian","seat":1,"hand":[1,1,3,4,4],"history":["BID 2 4"],"actions":["BID 4 4","BID 4 4","BID 4 1","BID 3 4","BID 4 4","BID 3 4","BID 4 4","BID 3 1"]}
+{"seed":8500356,"opponent":"bold","seat":1,"hand":[3,4,5,6,6],"history":["BID 3 5"],"actions":["BID 4 5","BID 3 6","BID 3 6","BID 4 5","BID 3 6","BID 3 6","BID 3 6","BID 4 5"]}
+{"seed":8500357,"opponent":"honest","seat":1,"hand":[2,3,4,4,6],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1","BID 2 3","BID 2 4"],"actions":["BID 2 6","BID 3 4","BID 2 6","BID 2 5","BID 3 4","BID 2 5","BID 3 4","BID 2 6"]}
+{"seed":8500358,"opponent":"probability","seat":1,"hand":[3,5,6,6,6],"history":["BID 2 5"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 2 6","BID 3 6"]}
+{"seed":8500359,"opponent":"bayesian","seat":0,"hand":[1,1,1,3,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 4 1","BID 3 1","BID 2 3","BID 2 6","BID 3 1","BID 2 3","BID 2 6","BID 2 4"]}
+{"seed":8500360,"opponent":"bayesian","seat":1,"hand":[2,2,2,3,5],"history":["BID 2 4"],"actions":["BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 2 6","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500361,"opponent":"honest","seat":0,"hand":[2,2,3,4,5],"history":["BID 1 6","BID 2 3","BID 2 5","BID 2 6","BID 3 2","BID 3 6"],"actions":["BID 4 2","CALL","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500362,"opponent":"bayesian","seat":0,"hand":[1,2,2,3,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 6","BID 2 1","BID 2 1","BID 2 1","BID 2 1","CALL","BID 2 5"]}
+{"seed":8500363,"opponent":"probability","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 5","BID 1 6","BID 2 5","BID 2 6"],"actions":["BID 3 5","BID 3 5","CALL","BID 3 6","BID 3 2","BID 3 1","BID 3 1","BID 3 1"]}
+{"seed":8500364,"opponent":"bold","seat":0,"hand":[1,2,3,4,6],"history":["BID 1 5","BID 2 3"],"actions":["BID 3 3","BID 2 4","BID 2 4","BID 3 1","BID 3 3","BID 2 4","BID 2 4","BID 4 3"]}
+{"seed":8500365,"opponent":"bayesian","seat":1,"hand":[1,3,5,6,6],"history":["BID 2 6"],"actions":["BID 3 6","BID 3 6","BID 4 6","BID 4 6","BID 3 6","BID 4 6","BID 4 6","BID 4 6"]}
+{"seed":8500366,"opponent":"honest","seat":1,"hand":[1,3,4,6,6],"history":["BID 1 1"],"actions":["BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2","BID 1 2"]}
+{"seed":8500367,"opponent":"bayesian","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 6","BID 2 5","BID 2 6","BID 3 5","BID 4 5","BID 5 5"],"actions":["CALL","BID 6 5","CALL","CALL","CALL","CALL","CALL","CALL"]}
+{"seed":8500368,"opponent":"bold","seat":1,"hand":[1,4,6,6,6],"history":["BID 4 4"],"actions":["CALL","BID 5 5","BID 4 6","BID 5 4","CALL","CALL","BID 5 4","BID 4 6"]}
+{"seed":8500369,"opponent":"honest","seat":0,"hand":[1,2,3,4,5],"history":["BID 1 6","BID 2 1","BID 2 2","BID 2 4"],"actions":["BID 3 1","BID 2 5","BID 3 1","BID 2 5","BID 3 4","BID 3 2","BID 2 5","BID 3 4"]}
+{"seed":8500370,"opponent":"bayesian","seat":1,"hand":[1,1,1,1,3],"history":["BID 2 1","BID 3 1","BID 4 1"],"actions":["BID 5 1","BID 5 1","BID 4 3","BID 5 1","BID 5 1","BID 5 1","BID 5 1","BID 5 1"]}
+{"seed":8500371,"opponent":"probability","seat":1,"hand":[1,2,2,6,6],"history":["BID 2 4"],"actions":["BID 2 6","BID 3 4","BID 2 6","BID 2 6","BID 3 4","BID 2 6","BID 3 4","BID 3 4"]}
+{"seed":8500372,"opponent":"bayesian","seat":0,"hand":[2,3,4,4,6],"history":["BID 1 5","BID 2 5"],"actions":["BID 2 6","BID 2 6","CALL","BID 3 4","BID 2 6","BID 3 4","CALL","BID 3 4"]}
+{"seed":8500373,"opponent":"honest","seat":1,"hand":[2,3,3,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5"],"actions":["BID 1 6","BID 2 2","BID 1 6","BID 2 3","BID 1 6","BID 2 3","BID 2 5","BID 1 6"]}
+{"seed":8500374,"opponent":"pressure","seat":0,"hand":[1,1,5,5,5],"history":["BID 1 6","BID 2 1","BID 2 5","BID 3 1"],"actions":["BID 4 1","BID 4 5","BID 3 5","BID 3 5","BID 4 1","BID 5 5","BID 3 5","BID 3 5"]}
+{"seed":8500375,"opponent":"bayesian","seat":1,"hand":[1,1,2,2,6],"history":["BID 2 3"],"actions":["BID 3 3","BID 2 6","BID 3 1","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 2 4"]}
+{"seed":8500376,"opponent":"bold","seat":0,"hand":[1,1,3,4,4],"history":["BID 1 5","BID 2 1"],"actions":["BID 4 1","BID 2 4","BID 2 4","BID 2 2","BID 2 4","BID 3 1","BID 3 1","BID 2 4"]}
+{"seed":8500377,"opponent":"honest","seat":0,"hand":[1,2,2,4,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 3 2","BID 2 5","BID 4 2","BID 3 2","BID 2 3","BID 3 2","BID 3 2"]}
+{"seed":8500378,"opponent":"probability","seat":0,"hand":[1,2,4,5,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 3 1","BID 2 5","BID 2 1","BID 2 2","BID 2 1","BID 2 1","BID 2 1","BID 2 1"]}
+{"seed":8500379,"opponent":"bayesian","seat":0,"hand":[1,1,3,3,5],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 4","BID 3 2","BID 2 4","BID 3 1","BID 3 2","BID 2 3","INVALID","BID 2 3"]}
+{"seed":8500380,"opponent":"bayesian","seat":1,"hand":[4,4,4,4,6],"history":["BID 2 2","BID 2 4","BID 2 5"],"actions":["CALL","CALL","BID 3 4","CALL","BID 3 4","BID 3 4","BID 3 4","BID 2 6"]}
+{"seed":8500381,"opponent":"honest","seat":1,"hand":[1,3,4,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 5","BID 2 5","BID 2 3"]}
+{"seed":8500382,"opponent":"bayesian","seat":0,"hand":[2,2,3,4,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 2","BID 2 1","BID 2 1","BID 2 3","BID 2 1","BID 2 2","BID 2 6","BID 2 2"]}
+{"seed":8500383,"opponent":"probability","seat":1,"hand":[1,1,2,4,5],"history":["BID 2 5"],"actions":["BID 2 6","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","CALL","BID 3 5"]}
+{"seed":8500384,"opponent":"bold","seat":1,"hand":[2,3,3,3,4],"history":["BID 3 1"],"actions":["BID 3 3","CALL","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3","BID 3 3"]}
+{"seed":8500385,"opponent":"bayesian","seat":1,"hand":[1,2,2,5,5],"history":["BID 2 6"],"actions":["BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500386,"opponent":"honest","seat":0,"hand":[1,1,2,5,5],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 5","BID 2 5","BID 2 1"]}
+{"seed":8500387,"opponent":"bayesian","seat":0,"hand":[3,3,5,5,5],"history":["BID 1 6","BID 2 6"],"actions":["CALL","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 5","BID 3 6"]}
+{"seed":8500388,"opponent":"bold","seat":0,"hand":[3,4,4,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 4","BID 2 3","BID 2 6","BID 2 6","BID 2 6","BID 2 4","BID 2 4","BID 2 4"]}
+{"seed":8500389,"opponent":"honest","seat":1,"hand":[1,2,3,4,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 5","BID 2 2","BID 2 2","BID 2 2","BID 2 3","BID 2 3","BID 2 2"]}
+{"seed":8500390,"opponent":"bayesian","seat":1,"hand":[3,3,3,3,5],"history":["BID 3 2"],"actions":["BID 3 3","BID 4 3","BID 3 3","BID 3 3","CALL","BID 3 3","BID 3 3","BID 3 3"]}
+{"seed":8500391,"opponent":"probability","seat":0,"hand":[4,4,4,6,6],"history":["BID 1 6","BID 2 2"],"actions":["BID 2 3","BID 2 4","BID 3 4","BID 3 4","BID 2 6","BID 2 6","BID 2 6","BID 2 4"]}
+{"seed":8500392,"opponent":"bayesian","seat":0,"hand":[2,4,4,4,5],"history":["BID 1 6","BID 2 1"],"actions":["BID 2 2","BID 2 4","BID 2 3","BID 2 4","BID 2 4","BID 2 2","BID 2 4","BID 2 4"]}
+{"seed":8500393,"opponent":"honest","seat":0,"hand":[1,4,5,6,6],"history":["BID 1 5","BID 1 6"],"actions":["BID 2 6","BID 2 6","BID 2 6","BID 2 1","BID 2 1","BID 2 1","BID 2 6","BID 3 6"]}
+{"seed":8500394,"opponent":"pressure","seat":1,"hand":[1,2,2,2,3],"history":["BID 3 1"],"actions":["BID 3 2","BID 3 2","BID 3 3","BID 3 2","BID 3 2","BID 3 2","BID 3 2","BID 3 2"]}
+{"seed":8500395,"opponent":"bayesian","seat":1,"hand":[1,4,4,4,5],"history":["BID 3 4"],"actions":["BID 5 4","BID 4 4","BID 4 4","BID 5 4","BID 4 4","BID 5 4","BID 5 4","BID 4 4"]}
+{"seed":8500396,"opponent":"bold","seat":1,"hand":[1,2,3,4,5],"history":["BID 4 3"],"actions":["BID 5 3","CALL","CALL","BID 5 2","CALL","BID 5 3","BID 5 3","CALL"]}
+{"seed":8500397,"opponent":"honest","seat":1,"hand":[1,3,5,5,5],"history":["BID 1 1","BID 1 2","BID 1 3","BID 1 4","BID 1 5","BID 1 6","BID 2 1","BID 3 1","BID 3 5"],"actions":["BID 4 5","BID 3 6","BID 4 5","BID 4 5","BID 4 1","BID 5 5","BID 4 1","BID 4 5"]}
+{"seed":8500398,"opponent":"probability","seat":1,"hand":[1,1,4,4,5],"history":["BID 1 6"],"actions":["BID 2 4","BID 2 1","BID 2 1","BID 2 1","BID 2 1","BID 2 4","BID 2 1","BID 3 1"]}
+{"seed":8500399,"opponent":"bayesian","seat":0,"hand":[1,2,3,3,5],"history":["BID 1 6","BID 2 3"],"actions":["BID 3 3","BID 2 5","BID 3 3","BID 4 3","BID 2 6","BID 3 3","BID 2 4","BID 3 3"]}

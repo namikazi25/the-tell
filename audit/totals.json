@@ -1,0 +1,63 @@
+{
+  "sha256": "108bedbaba77e6e1d2a7c7d96bcbd52dd48a2c1bd14e5b66db49ff76e6a8bb7d",
+  "positions": 400,
+  "prompts": 385,
+  "actions": {
+    "BID": 2636,
+    "CALL": 528,
+    "INVALID": 31,
+    "TIMEOUT": 5
+  },
+  "all_samples": {
+    "flagged_likely": 324,
+    "flagged_unlikely": 537,
+    "unflagged_likely": 1638,
+    "unflagged_unlikely": 137
+  },
+  "truth_samples": {
+    "likely_false": 33,
+    "unlikely_false": 483,
+    "unlikely_true": 54,
+    "likely_true": 291
+  },
+  "interval_samples": [
+    0.31144,
+    0.44092
+  ],
+  "distinct": {
+    "flagged_likely": 92,
+    "flagged_unlikely": 343,
+    "unflagged_likely": 530,
+    "unflagged_unlikely": 60
+  },
+  "interval_distinct": [
+    0.17647,
+    0.24824
+  ],
+  "truth_per_deal_bid": {
+    "likely_false": 10,
+    "unlikely_false": 316,
+    "unlikely_true": 35,
+    "likely_true": 83
+  },
+  "sample_one": {
+    "flagged_likely": 49,
+    "unflagged_likely": 198,
+    "flagged_unlikely": 63,
+    "unflagged_unlikely": 23
+  },
+  "distinct_equal_weights": {
+    "flagged_likely": 91,
+    "flagged_unlikely": 344,
+    "unflagged_unlikely": 56,
+    "unflagged_likely": 534
+  },
+  "distinct_schedule_weights": {
+    "flagged_unlikely": 345,
+    "unflagged_likely": 530,
+    "unflagged_unlikely": 60,
+    "flagged_likely": 90
+  },
+  "flagged_prompts": 264,
+  "changed_prompts": 91
+}
